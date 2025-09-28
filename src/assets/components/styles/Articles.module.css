@@ -1,0 +1,44 @@
+.articles {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: flex-start;
+    grid-area: footer;
+}
+.article img {
+    width: 100px;
+    height: 130px;
+}
+.article {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.articleInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: left;
+    align-items: flex-start;
+}
+.num {
+    color: var(--red500);
+}
+.title {
+    color: var(--navy950);
+}
+.title:active {
+    color: var(--red500);
+    cursor: pointer;
+}
+.text {
+    color: var(--navy600);
+}
+
+@media screen and (min-width: 1440px) {
+    .articles {
+        flex-direction: row;
+        gap: 2.5rem;
+    }
+}

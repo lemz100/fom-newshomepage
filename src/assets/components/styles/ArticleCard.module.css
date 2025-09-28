@@ -1,0 +1,39 @@
+.articleCard {
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: var(--navy950);
+    grid-area: sidebar;
+}
+.heading {
+    color: var(--gold400);
+    align-self: flex-start;
+}
+.articleList {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    flex-direction: column;
+}
+.article {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.title {
+    color: white;
+}
+.text {
+    color: var(--grey300);
+}
+.title:active {
+    cursor: pointer;
+    color: var(--gold400);
+}
+
+@media screen and (min-width: 1440px) {
+    .articleCard {
+        width: 350px;
+    }
+}

@@ -1,0 +1,34 @@
+header.desktop {
+    display: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    grid-area: header;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+.logo {
+    height: 28px;
+    width: 45px;
+}
+
+.navbar p:active {
+    cursor: pointer;
+    color: var(--gold400);
+}
+
+@media screen and (min-width: 1440px) {
+    header.mobile {
+        display: none;
+    }
+    header.desktop {
+        display: flex;
+    }
+}

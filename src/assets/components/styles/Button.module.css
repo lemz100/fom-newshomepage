@@ -1,0 +1,13 @@
+.button {
+    padding: 0.5rem 2rem;
+    text-align: center;
+    color: white;
+    background-color: var(--navy950);
+    text-transform: uppercase;
+    display: flex;
+    border: none;
+}
+.button:active {
+    background-color: var(--red500);
+    color: var(--navy950);
+}
